@@ -28,7 +28,7 @@ clock();setInterval(clock,15000)
 try{document.body.classList.toggle('dark',(localStorage.mode|| (matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'))==='dark')}catch{}
 q('#theme').onclick=()=>{let dark=document.body.classList.toggle('dark');try{localStorage.mode=dark?'dark':'light'}catch{}}
 const data=[
-['Internal Auditor · Finance & Accounting','I’m an internal auditor at APCO Group with 6½ years of work and articleship experience across automotive retail, footwear manufacturing and banking. I’m open to roles in India and the Gulf.','APCO Group|Internal controls|SAP & ERP|Financial analysis'],
+['Internal Auditor · Finance & Accounting','As an internal auditor at APCO Group, I review financial controls, check compliance and recommend ways to improve operations. I’m open to audit and finance roles in India and the Gulf.','APCO Group|Internal controls|SAP & ERP|Financial analysis'],
 ['Internal Audit · Risk & Compliance','At APCO Group, I review dealership controls and report gaps to management. My articleship included statutory branch audits at State Bank of India and Kerala Gramin Bank.','Operational audits|Compliance|Bank audits|Audit reporting'],
 ['Finance · Accounting & Budgeting','At Mmark Footwear, I led finance and accounting work for five manufacturers. I prepared management reports, handled tax filings and supported audits.','Budgeting|MIS reporting|GST & TDS|Tally Prime|SAP']]
 function choose(id,fn){let buttons=all(id+' button');buttons.forEach((b,i)=>b.onclick=()=>{buttons.forEach(x=>x.setAttribute('aria-pressed',x===b));fn(i)})}
